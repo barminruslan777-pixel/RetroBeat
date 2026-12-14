@@ -1,0 +1,5 @@
+// RetroBeat — телефонная DAW в стиле 90-х / начала 2000-х.
+// AGP 9 работает на встроенном Kotlin, отдельный плагин kotlin-android не нужен.
+plugins {
+    id 'com.android.application' version '9.0.1' apply false
+}
